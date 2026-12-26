@@ -18,8 +18,14 @@ async function pdfBytes(asset){
 }
 async function engine(){
  if(pdfLib)return pdfLib;
- const url=s=>pdfPack.external?new URL(s,document.baseURI).href:URL.createObjectURL(new Blob([unpack(s)],{type:'text/javascript'}));
- pdfLib=await import(url(pdfPack.lib));pdfLib.GlobalWorkerOptions.workerSrc=url(pdfPack.worker);return pdfLib
+ const script=bytes=>URL.createObjectURL(new Blob([bytes],{type:'text/javascript'}));
+ const src=pdfPack.external?new URL(pdfPack.lib,document.baseURI).href:script(unpack(pdfPack.lib));
+ // Fetch the worker alongside the library and the first paper, only when a paper opens.
+ pdfLib=Promise.all([import(src),pdfBytes(pdfPack.worker)]).then(([lib,worker])=>{
+  lib.GlobalWorkerOptions.workerSrc=script(worker);
+  return lib
+ }).catch(error=>{pdfLib=null;throw error});
+ return pdfLib
 }
 class OfflineFiles{
  async fetch({filename}){let entry=pdfPack.resources[filename];if(!entry)throw Error('PDF resource missing');return pdfBytes(entry)}
