@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f5f5f7">
+<meta name="description" content="高中物理交互实验和高考模型选讲。拖动视角、分步播放，从运动、受力和能量变化看懂题目。">
+<title>物理引擎 · Physics Lab</title>
+<style>/*styles*/</style>
+</head>
+<body>
+<header><div class="wrap top">
+<a class="brand" href="#lab" aria-label="物理引擎 · Physics Lab">
+<svg width="36" height="36" viewBox="-20 -20 40 40" fill="none" stroke="currentColor" stroke-width="1.85"><circle r="3.2" fill="currentColor" stroke="none"/><ellipse rx="18.8" ry="7" transform="rotate(-35)"/><ellipse rx="18.8" ry="7" transform="rotate(25)"/><ellipse rx="18.8" ry="7" transform="rotate(85)"/></svg>
+物理引擎<span>Physics Lab</span></a>
+<nav><a href="#lab">实验室</a><a href="#models">模型库</a><a href="#exam">高考卷专项</a><a href="#history">学习记录</a></nav>
+<div class="tools"><button id="search" data-icon="search" aria-label="搜索模型" title="搜索模型 (/)"></button><i></i><button id="theme" title="切换深色模式" aria-label="切换深色模式"></button></div>
+</div></header>
+<main class="wrap">
+<section id="lab">
+<!--walk-->
+<div class="titlebar">
+<div><div class="crumb"><a href="#models">模型库</a><span data-icon="right"></span><span id="category"></span></div>
+<button id="choose" title="切换模型"><h1 id="title"></h1><span data-icon="down"></span></button></div>
+<div class="actions"><button id="guide" class="pill" aria-label="实验指南"><span data-icon="book"></span>实验指南</button><button id="fav" class="pill" aria-label="收藏模型"></button></div>
+</div>
+<button id="trace" hidden></button>
+<div class="workspace">
+<div id="stage">
+<canvas aria-label="物理动画，双击全屏或退出全屏" id="scene"></canvas>
+<div class="hud"><div class="time"><span data-icon="clock"></span><span id="timer"></span></div>
+<span id="rotateTip" hidden>拖动旋转 · 双击全屏</span><div class="views"><button id="spatial" title="切换立体视角"></button><button id="repeat" title="循环播放" aria-label="循环播放" data-icon="repeat"></button><button id="wide" title="全屏" aria-label="全屏" data-icon="expand"></button></div></div>
+<div class="player">
+<button id="start" aria-label="回到起点" title="回到起点" data-icon="reset"></button>
+<button id="play" aria-label="播放"></button>
+<button id="step" aria-label="前进一帧" title="前进一帧" data-icon="step"></button>
+<input type="range" id="timeline" min="0" max="10000" step="1" aria-label="实验进度">
+<span id="duration"></span>
+<div class="ratebox"><button id="speed" title="播放速度"></button><div id="rates" hidden></div></div>
+</div>
+</div>
+<aside class="card"><div class="row"><h2><span data-icon="sliders"></span>实验参数</h2><button id="reset"><span data-icon="reset"></span>重置</button></div>
+<div id="variants" hidden></div><div id="params"></div><div id="toggles"></div>
+</aside>
+</div>
+<div class="reports">
+<section class="card stats"><div class="row"><h2><span data-icon="activity"></span>实时数据</h2><button id="export" title="导出 CSV 数据" aria-label="导出 CSV 数据" data-icon="download"></button></div><div id="readings"></div><div class="note" id="note"></div></section>
+<section class="card graph"><div class="row"><h2><span data-icon="chart"></span>实验图像</h2><div id="tabs"></div></div><canvas id="plot" aria-label="实验图像，可拖动进度"></canvas><div id="equation"></div></section>
+</div>
+<section id="question" class="card"></section>
+</section>
+<!--exam--><section hidden id="library"></section>
+</main>
+<footer class="wrap">
+ <span>物理引擎 · Physics Lab</span>
+ <span id="viewStats" role="status" aria-live="polite" aria-atomic="true">
+  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M2 12Q6 4.5 12 4.5T22 12Q18 19.5 12 19.5T2 12Z"/><circle cx="12" cy="12" r="3.3"/></svg>
+  <span id="viewLabel">累计浏览</span><strong id="viewCount">—</strong>
+ </span>
+ <span class="footTopic">高中物理　/　模型实验</span>
+</footer>
+<dialog><div class="modalhead row"><h2 id="modalTitle"></h2><button id="close" data-icon="close" aria-label="关闭"></button></div><div id="modalbody"></div></dialog>
+<div id="toast" role="status"></div>
+<script>/*scripts*/</script>
+</body></html>

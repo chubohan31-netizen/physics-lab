@@ -1,0 +1,31 @@
+<section id="walk" hidden>
+ <div id="studyBar"><button class="returnPaper" id="backPaper"><span data-icon="right"></span>返回试卷</button><span class="divider"></span><span id="paperOrigin"></span></div>
+ <div id="readingSpace">
+  <article class="card" id="original">
+   <div class="row"><div class="headQ"><h1 id="studyTitle"></h1><span id="questionType"></span></div><button id="lessonMark"></button></div>
+   <div id="questionBody"></div>
+   <div id="goArea"><button id="extract" class="pill prime"><span data-icon="scan"></span>数据提取</button></div>
+  </article>
+  <section class="card" id="givens" hidden>
+   <div class="row"><h2>已知条件</h2><span id="fixed" data-icon="lock" title="按原题固定条件"></span></div>
+   <div id="givenRows"></div>
+   <div id="want"></div>
+   <div id="liftArea"><button id="lift" class="pill prime"><span data-icon="cube"></span>题目立体化</button></div>
+  </section>
+  <div id="visual" hidden><div id="mount"></div><div id="lessonSteps"></div></div>
+  <section id="method" class="card" hidden>
+   <section class="hint">
+    <h2><button class="hintToggle" aria-expanded="false" aria-controls="laws"><span id="formulaHeading">公式</span><span class="hintAction" aria-hidden="true"></span></button></h2>
+    <div class="hintBody"><div id="laws" inert aria-hidden="true"></div></div>
+   </section>
+   <section class="hint">
+    <h2><button class="hintToggle" aria-expanded="false" aria-controls="reason"><span id="solveHeading">解题思路</span><span class="hintAction" aria-hidden="true"></span></button></h2>
+    <div class="hintBody"><ol id="reason" inert aria-hidden="true"></ol></div>
+   </section>
+   <section class="hint" id="answerHint">
+    <h2><button class="hintToggle" aria-expanded="false" aria-controls="conclusion"><span>答案</span><span class="hintAction" aria-hidden="true"></span></button></h2>
+    <div class="hintBody"><div id="conclusion" inert aria-hidden="true"></div></div>
+   </section>
+  </section>
+ </div>
+</section>

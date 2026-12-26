@@ -1,0 +1,83 @@
+<section hidden id="exam">
+ <div id="catalog">
+  <div class="titlebar"><div><div class="crumb">高中物理<span data-icon="right"></span>试卷练习</div><h1>高考卷专项</h1></div></div>
+  <div class="shelfHead"><h2>2025 年高考</h2><span>物理模型选题</span></div>
+  <div id="shelf25"></div>
+  <p class="catalogNote">根据 GaokaoHub 公开题目提炼可演示的考点。河南卷与新课标Ⅰ卷同题，掌握进度同步。</p>
+  <div class="shelfHead"><h2>专项训练</h2><span>力学</span></div>
+  <div id="paperList">
+   <a class="paperCard night" href="#exam/october">
+    <div class="cover">
+     <svg viewBox="0 0 600 250" aria-hidden="true" fill="none">
+      <defs>
+       <radialGradient id="world" cx=".24" cy=".12" r=".86"><stop stop-color="#fcfcfd"/><stop offset=".32" stop-color="#c7c8ca"/><stop offset=".68" stop-color="#505154"/><stop offset=".94" stop-color="#191a1d"/><stop offset="1" stop-color="#404144"/></radialGradient>
+       <radialGradient id="moonlet" cx=".25" cy=".15" r=".9"><stop stop-color="white"/><stop offset=".6" stop-color="#d3d3d5"/><stop offset="1" stop-color="#59595c"/></radialGradient>
+       <pattern id="starfield" width="93" height="77" patternUnits="userSpaceOnUse"><circle cx="29" cy="58" r=".8" fill="#fff6"/><circle cx="61" cy="27" r=".5" fill="#fff5"/><circle cx="3" cy="15" r=".5" fill="#fff5"/></pattern>
+      </defs>
+      <rect width="600" height="250" fill="url(#starfield)"/>
+      <g transform="translate(300 125) rotate(-17)">
+       <ellipse rx="252" ry="58" stroke="#ffffff59" stroke-dasharray="4 6"/>
+       <ellipse rx="193" ry="43" stroke="#fffb"/>
+       <circle r="82" fill="url(#world)" stroke="#fff5"/>
+       <path d="M-193 0A193 43 0 0 0 193 0" stroke="#fffd"/>
+       <path d="M-252 0A252 58 0 0 0 252 0" stroke="#fff9" stroke-dasharray="4 6"/>
+       <circle cx="-171" cy="20" r="10" fill="url(#moonlet)"/><circle cx="236" cy="-20" r="6" fill="url(#moonlet)"/>
+      </g>
+     </svg>
+    </div>
+    <div class="paperMeta"><div><small>27 届高三　·　力学选题</small><h2>10 月检测训练</h2><p data-progress="october"></p></div><span data-icon="right"></span></div>
+   </a>
+   <a class="paperCard" href="#exam/sample">
+    <div class="cover">
+     <svg viewBox="0 0 600 250" fill="none" aria-hidden="true">
+      <defs><radialGradient id="steel" cx=".28" cy=".16" r=".88"><stop stop-color="#b2b3b8"/><stop offset=".4" stop-color="#5a5b5e"/><stop offset=".85" stop-color="#17181a"/><stop offset="1" stop-color="#3c3d40"/></radialGradient>
+       <linearGradient id="stone" x2="0" y2="1"><stop stop-color="#babbbf"/><stop offset="1" stop-color="#dbdbde"/></linearGradient>
+       <pattern width="25" height="25" patternUnits="userSpaceOnUse" id="gridDots"><circle cx="5" cy="4" r=".9" fill="#0002"/></pattern>
+      </defs>
+      <rect width="600" height="250" fill="url(#gridDots)"/>
+      <path d="M67 85h117v172H67z" fill="url(#stone)"/><path d="M184 85l26-13v180h-26z" fill="#959699"/><path d="M67 85l26-13h117l-26 13z" fill="#fcfcfc"/>
+      <path d="M184 58Q355 58 487 242" stroke="#292a2d" stroke-width="1.6" stroke-dasharray="5 5"/>
+      <g fill="#343538"><circle cx="218" cy="60" r="3.2"/><circle cx="251" cy="65" r="3.2"/><circle cx="283" cy="74" r="3.2"/><circle cx="315" cy="87.5" r="3.2"/></g>
+      <path d="M345 104h92m-92 0v91m0-91 84 52" stroke="#55565a" stroke-width="1.4"/>
+      <path d="m443 104-11-5v10zm-98 97-5-11h10zm89-42-7-10-5 8z" fill="#444548"/>
+      <circle cx="184" cy="58" r="21" fill="url(#steel)" opacity=".32"/><circle cx="345" cy="104" r="21" fill="url(#steel)"/>
+     </svg>
+    </div>
+    <div class="paperMeta"><div><small>原创模拟卷　·　单项选择</small><h2>力学专项训练</h2><p data-progress="sample"></p></div><span data-icon="right"></span></div>
+   </a>
+  </div>
+  
+ </div>
+ <div hidden id="paperDetail">
+  <div class="titlebar"><div><div class="crumb"><a href="#exam">高考卷专项</a><span data-icon="right"></span><span id="paperTopic">力学</span></div><h1 id="paperTitle"></h1></div><a href="#exam" class="pill returnPaper"><span data-icon="right"></span>全部试卷</a></div>
+  <div class="sourceLine" id="sourceLine"><span>保留原题号 · 仅展示选取的模型练习</span><a id="online25" hidden target="_blank" rel="noopener noreferrer">GaokaoHub 原卷 ↗</a></div>
+  <div class="examLayout">
+   <div class="reader">
+    <div class="pdfTools">
+     <div class="pager"><button id="prevPage" aria-label="上一页"><span data-icon="right"></span></button><select id="pages" aria-label="选择页码"></select><button id="nextPage" aria-label="下一页" data-icon="right"></button></div>
+     <div class="zoom"><button id="minus" aria-label="缩小">−</button><button id="scale" title="恢复适合宽度">100%</button><button id="plus" aria-label="放大">+</button></div>
+     <button id="getPDF" title="下载试卷" aria-label="下载试卷" data-icon="download"></button>
+    </div>
+    <div id="loading" role="status">正在排版…</div>
+    <div id="scrollpaper"><div id="sheet"><canvas id="pdfcanvas" aria-label="试卷原题"></canvas><canvas id="lowerpage" hidden></canvas><div id="targets"></div><div id="ring" hidden></div>
+     <div id="under" hidden><button id="master"></button><button id="learn">开始立体学习 <span data-icon="right"></span></button></div>
+    </div></div>
+   </div>
+   <div class="exinfo">
+    <section class="card">
+     <div class="row"><h2><span data-icon="book"></span>试卷进度</h2><div id="count"></div></div>
+     <div class="bar"><div id="barfill"></div></div>
+     <div id="qmap"></div>
+     <p id="instructions">点击原题或题号，标记掌握或开始立体学习。</p>
+    </section>
+    <section class="card" id="focusCard" hidden>
+     <h2 id="focusTitle"></h2>
+     <canvas id="smallView" aria-label="本题模型预览"></canvas>
+     <p id="focusText"></p>
+     <a id="onlineQ25" class="original25" hidden target="_blank" rel="noopener noreferrer">查看网站原题 ↗</a>
+     <button id="jump" class="small">定位到原题 <span data-icon="right"></span></button>
+    </section>
+   </div>
+  </div>
+ </div>
+</section>
